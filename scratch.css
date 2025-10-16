@@ -1,0 +1,33 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f8f9fb;
+    color: #232b38;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1 {
+    background: #2c3e50;
+    color: white;
+    padding: 8px 0 10px 0;
+    margin: 0;
+    text-align: center;
+    font-size: 3rem;
+    letter-spacing: 1px;
+}
+footer{
+    background: #2c3e50;
+    color: white;
+    padding: 0cm;
+    margin: 0;
+    text-align: center;
+    font-size: 1rem;
+    letter-spacing: 1px;
+}
+h2 img {
+    vertical-align: middle;
+    margin-right: 10px;
+    box-sizing: content-box;
+    grid-template-columns: max-content auto;
+}
